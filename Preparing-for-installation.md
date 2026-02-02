@@ -5,4 +5,5 @@
 * открутить 4 шурупа по углам основной платы и аккуратно сдвинуть основную плату в сторону;
 * далее вы получаете доступ к основным 4 точкам пайки для подключения электронной чип-платы "Автовахтер"
 
-![Preparing for installation](https://github.com/user-attachments/assets/7af586c4-6225-4d06-bd1d-92f80c360303)
+![Preparing for installation_s](https://github.com/user-attachments/assets/3b793fa0-f7fc-4cd0-9834-537c061bf390)
+
